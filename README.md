@@ -2,6 +2,8 @@
 
 [Italiano](#italiano) · [English](#english)
 
+**Curriculum vitae** · [Italiano (PDF)](https://github.com/marcocalo99/marcocalo99/raw/refs/heads/main/CV/Marco_Calo_CV_IT.pdf) · [English (PDF)](https://github.com/marcocalo99/marcocalo99/raw/refs/heads/main/CV/Marco_Calo_CV_EN.pdf)
+
 ## Italiano
 
 Sono dottorando in fisica teorica all’**Università del Salento**, Lecce, e insegno matematica e fisica nella scuola secondaria di secondo grado.

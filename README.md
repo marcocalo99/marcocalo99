@@ -4,7 +4,7 @@
 
 ## Italiano
 
-Sono dottorando in fisica teorica all’**Università del Salento**, a Lecce, e insegno matematica e fisica nella scuola secondaria di secondo grado.
+Sono dottorando in fisica teorica all’**Università del Salento**, Lecce, e insegno matematica e fisica nella scuola secondaria di secondo grado.
 
 ### Ricerca
 

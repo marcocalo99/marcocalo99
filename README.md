@@ -25,6 +25,8 @@ Marco Calò, Francesco De Paolis. [Stable Cosmology and Screening–Growth Trade
 
 ### Didattica
 
+[Matematica](https://github.com/marcocalo99/Matematica-Liceo-Scientifico-Studenti) · [Fisica](https://github.com/marcocalo99/Fisica-Liceo-Scientifico-Studenti)
+
 Preparo materiali di matematica e fisica in italiano per il quinquennio del liceo scientifico. Le due collane affiancano alle dispense in LaTeX esercizi a difficoltà crescente, costruzioni con GeoGebra, esperienze di laboratorio e simulazioni interattive.
 
 Per domande sulla mia ricerca, segnalazioni o suggerimenti sui materiali didattici, puoi scrivermi a [marco.calo@unisalento.it](mailto:marco.calo@unisalento.it).
@@ -51,6 +53,8 @@ Marco Calò, Francesco De Paolis. [Stable Cosmology and Screening–Growth Trade
 - [COVID-19 in Italy](https://github.com/marcocalo99/COVID19-Italy-Data-Analysis) · An early scientific computing project exploring daily case counts with a Gompertz model and Markov chain Monte Carlo sampling.
 
 ### Teaching
+
+[Mathematics](https://github.com/marcocalo99/Matematica-Liceo-Scientifico-Studenti) · [Physics](https://github.com/marcocalo99/Fisica-Liceo-Scientifico-Studenti)
 
 I develop Italian-language mathematics and physics materials for the five years of the *liceo scientifico*. The collections combine LaTeX chapters, graded problems, GeoGebra constructions, laboratory activities and interactive simulations.
 

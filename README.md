@@ -14,7 +14,7 @@ Studio come le modifiche alla relatività generale influenzano l’espansione de
 
 Collaboro allo sviluppo di **MIDNA**, un software in Python per l’inferenza cosmologica. Per confrontare i modelli utilizzo le oscillazioni acustiche barioniche e analizzo la forma completa dello spettro di potenza della distribuzione delle galassie.
 
-### Pubblicazioni
+### [Pubblicazioni](https://github.com/marcocalo99/Pubblicazioni)
 
 Marco Calò, Francesco De Paolis. [Stable Cosmology and Screening–Growth Trade-Off in Rational–Logarithmic f(R) Gravity](https://www.mdpi.com/2218-1997/13/1/1). *Universe* **13**(1), 1 (2027). Pubblicato online il 23 dicembre 2026.
 
@@ -41,7 +41,7 @@ I study how modifications to general relativity affect the expansion of the Univ
 
 I contribute to **MIDNA**, a Python pipeline for cosmological inference. My work includes comparing models using baryon acoustic oscillations and the full shape of the galaxy power spectrum.
 
-### Publications
+### [Publications](https://github.com/marcocalo99/Pubblicazioni)
 
 Marco Calò, Francesco De Paolis. [Stable Cosmology and Screening–Growth Trade-Off in Rational–Logarithmic f(R) Gravity](https://www.mdpi.com/2218-1997/13/1/1). *Universe* **13**(1), 1 (2027). Published online on 23 December 2026.
 
